@@ -70,7 +70,7 @@ export default function CTA() {
               </a>
 
               <a
-                href="https://wa.me/918106092063"
+                href="https://wa.me/919666254571"
                 target="_blank"
                 className="
                 px-10

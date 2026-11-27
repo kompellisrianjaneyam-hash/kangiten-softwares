@@ -680,7 +680,7 @@ export default function VoiceROICalculator() {
                 {calculator.recommendedPlan}
               </div>
               <p className="mt-3 text-sm font-semibold text-white/70">
-                ₹{calculator.pricePerMinute}/min
+                ₹{calculator.pricePerMinute}/misn
               </p>
             </motion.div>
           </div>
