@@ -234,7 +234,7 @@ export default function ContactPage() {
               </div>
 
               <div>
-                📞 +91 9666254571
+                📞 +91 6303450609
               </div>
 
               <div>

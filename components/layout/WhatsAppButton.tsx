@@ -5,7 +5,7 @@ import { FaWhatsapp } from "react-icons/fa";
 export default function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/919666254571"
+      href="https://wa.me/916303450609"
       target="_blank"
       rel="noopener noreferrer"
       className="

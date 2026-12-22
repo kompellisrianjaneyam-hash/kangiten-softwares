@@ -6,7 +6,7 @@ export default function StructuredData() {
     url: "https://kangitensoftwares.in",
     logo: "https://kangitensoftwares.in/logo.png",
     email: "kangitensoftware@gmail.com",
-    telephone: "+919666254571",
+    telephone: "+916303450609",
   };
 
   return (

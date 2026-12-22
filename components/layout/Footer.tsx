@@ -127,7 +127,7 @@ return ( <footer className="bg-[#003F73] text-white">
           </li>
 
           <li>
-            📞 +91 9666254571
+            📞 +91 6303450609
           </li>
 
           <li>
@@ -136,7 +136,7 @@ return ( <footer className="bg-[#003F73] text-white">
 
           <li>
             <a
-              href="https://wa.me/919666254571"
+              href="https://wa.me/916303450609"
               target="_blank"
               rel="noopener noreferrer"
             >
